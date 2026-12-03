@@ -14,7 +14,7 @@ A compact, foldable 3D printer with a Scissor-Lift Z-axis mechanism and a fully 
 - Approximately 280 x 250 x 155 mm^3 folded footprint
 - 200 x 200 x 155 mm^3 build volume
 - Upside-down bed for low center of gravity
-- Pre-loaded thrust bearings and shoulder bolts to minimize z-wobble
+- Pre-loaded thrust bearings and shoulder bolts in scissor arms
 - Twisting 90-degree belt drive for Z-axis
 - Positron-style X and Y motion system
 
