@@ -1,21 +1,21 @@
 <div align="center">
   <h1>Crossitron</h1>
-
-  <img  style="max-width: 80%; height: auto;"  alt="final-build-folded" src="https://github.com/user-attachments/assets/8232040e-c58b-42b8-8370-9747aa19770f" />
-
-A compact foldable 3D printer with a Scissor-Lift Z-axis mechanism and a fully 3D Printed Chassis.
+A compact, foldable 3D printer with a Scissor-Lift Z-axis mechanism and a fully 3D Printed Chassis.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9b1b2e42-523e-4a9e-8547-460f985b127c" width="49%" />
+  <img src="https://github.com/user-attachments/assets/58cd8a60-616e-43cb-98ce-6f3712c268d3" width="49%" />
+</p>
 </div>
 
-
-https://github.com/user-attachments/assets/f13290de-9748-48bf-9590-2fcc3fee3b01
 
 # Features
 - Scissor Lift integrated Z-axis, foldable design
 - Mostly 3D printed body
-- 250mm x 250mm footprint for a 220 x 220 x 150 mm^3 build volume
+- Approximately 280 x 250 x 155 mm^3 folded footprint
+- 200 x 200 x 155 mm^3 build volume
 - Upside-down bed for low center of gravity
-- Pre-loaded thrust bearings for smooth z-axis operation
-- Twisting 90-degree belt drive
+- Pre-loaded thrust bearings and shoulder bolts to minimize z-wobble
+- Twisting 90-degree belt drive for Z-axis
 - Positron-style X and Y motion system
 
 
@@ -27,7 +27,11 @@ This project is based on the following community projects:
 
 
 # Images 
-<img width="2304" height="4096" alt="final-build" src="https://github.com/user-attachments/assets/f1c4c7f4-a1f1-42c3-957c-22f70192f363" />
+<p align="center">
+  <img width="80%" alt="Crossitron folded configuration" src="https://github.com/user-attachments/assets/8232040e-c58b-42b8-8370-9747aa19770f" />
+  <br />
+  <em>Crossitron in its folded configuration</em>
+</p>
 
 
 
