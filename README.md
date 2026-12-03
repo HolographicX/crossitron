@@ -3,7 +3,7 @@
 A compact, foldable 3D printer with a Scissor-Lift Z-axis mechanism and a fully 3D Printed Chassis.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9b1b2e42-523e-4a9e-8547-460f985b127c" width="49%" />
-  <img src="https://github.com/user-attachments/assets/58cd8a60-616e-43cb-98ce-6f3712c268d3" width="49%" />
+  <img src="https://github.com/user-attachments/assets/1d8905d7-53f2-49aa-99c7-2772899dd4b7" width="49%" />
 </p>
 </div>
 
