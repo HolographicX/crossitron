@@ -30,7 +30,6 @@ This project is based on the following community projects:
 <p align="center">
   <img width="80%" alt="Crossitron folded configuration" src="https://github.com/user-attachments/assets/8232040e-c58b-42b8-8370-9747aa19770f" />
   <br />
-  <em>Crossitron in its folded configuration</em>
 </p>
 
 
