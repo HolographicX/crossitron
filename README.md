@@ -19,12 +19,15 @@ A compact, foldable 3D printer with a Scissor-Lift Z-axis mechanism and a fully 
 - Positron-style X and Y motion system
 
 
-# Credits
+# Special Thanks
 This project is based on the following community projects:
 - [Lemontron](https://lemontron.com), which is based on the [Positron](https://positron3d.com/), for the chassis, X-Y motion system, toolhead and extruder design inspiration. 
 - [X Printer](https://hackaday.io/project/180369-x-printer-v2) - Original Inspiration and Z-Axis Design
 - [3Demo](https://www.youtube.com/watch?v=nRvL-KlX-9w)- Scissor Lift Motion mods for the X printer
 
+A huge thank you to the community and sponsors that made this project possible!
+## Sponsors
+<img width="700" height="166" alt="image" src="https://github.com/user-attachments/assets/8de3ccbc-c641-48bc-b087-5b9854bdbb2f" />
 
 # Images 
 <p align="center">
